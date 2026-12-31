@@ -25,8 +25,11 @@ print(student)
 print(student.keys())
 print(student.values())
 print(student.items())
+print(student.get("city"))
+student.update({"id":1})
+print(student)
 
 # update method
-# student.update(students)
+# student.update(students) #direct dictionary name ko update nehi karna hai update method sai
 # print(student)
 # .clear method remove all items(key-value pairs) from a dictionary

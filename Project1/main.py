@@ -1,7 +1,7 @@
 # Expense Tracker Project
 
 expensesList = [] # list of expenses in form of dictionary
-print("Welcome to Expense Tracker : ")
+print("Welcome to Expense Tracker : Khrcha kam kiya karo")
 
 while True:
     print("====MENU====")
@@ -32,7 +32,7 @@ while True:
 # 2. View All Expenses
     elif(choice ==2):
         if(len(expensesList) == 0):
-            print("No Expenses Added. Jao pehle khrcha kara. ")
+            print("No Expenses Added. Jao pehle khrcha karo. ")
         else:
             print("==== Ye y apka sara expense =====")  
             count = 1

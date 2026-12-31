@@ -16,13 +16,23 @@ class Student:
 
 student1 = Student(98,89,99)
 student1.average()
-# print(student1.average() )     
+# print(student1.average() )   
+# Is line mein 2 kaam ho rahe hain:
+# 1. student1.average() method dobara execute hota hai. Isliye method ke andar wala print(average) dobara value print karta hai.
+# 2. Outer print() method ke return value ko print karta hai.
+# Lekin aapke method mein return nahi hai.
+
+# Python jab kisi function ya method mein explicit return nahi paata, toh automatically None return karta hai.  
 
 
-# class Student():
+
+
+
+
+# class Student:
 
 #     def __init__(self,name,listOfMarks):
-          # name and listofmarks ko initialize kiye 
+#         #   name and listofmarks ko initialize kiye 
 #         self.name = name
 #         self.listOfmarks = listOfMarks
 #     def average(self):

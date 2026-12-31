@@ -12,7 +12,7 @@
 # Kelvin: 298.15     
  
 Celsius = float(input("Enetr the temprature in celsius: "))
-Fahrenheit = (Celsius * 9/5) + 32
+Fahrenheit = (Celsius * (9/5)) + 32
 Kelvin = Celsius + 273.15
 print("Fahrenheit: ", Fahrenheit)
 print("Kelvin: ", Kelvin)

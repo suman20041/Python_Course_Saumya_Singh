@@ -3,8 +3,8 @@
 
 class Laptop: # most same attribute details are write inside the class  because all object can easily access class level attribute.
     brand = "default"
-    RAM = "default 8GB"
-    price = "default 1 Lakh"
+    RAM = "8GB"
+    price = "1 Lakh"
 
 laptop1 = Laptop()  
 laptop1.brand = "Macbook" # object ki madhyam sai hamne attribute access kiya aur value change kardiya... it's priority more then the class level attribute value

@@ -2,9 +2,12 @@
 class Student:
     schoolName = "ABC School"
 
-    def __init__(self,name,course):
+    def __init__(self,name,course): # name and course object ka janekaro
         # print("Whenever a new object is created I am called automatically")
         # print(self)
+        # print(self.name) # error 'Student' object has no attribute 'name'
+        
+        # assignment opertaion
         self.name = name #use object ka kya name hai name ko assign kare 
         self.course = course #use object ka kya course hai course ko assign kare
 

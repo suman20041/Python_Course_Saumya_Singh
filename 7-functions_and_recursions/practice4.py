@@ -21,7 +21,7 @@ def countVowConso(userInput):
     return countVowel, countConsonants  
 
 # Function Call
-
+# if a function return 2 value then at the time of calling a function store value inside 2 variable 
 vowels, consonants = countVowConso("Suman Panda") 
 
 print(vowels, consonants)

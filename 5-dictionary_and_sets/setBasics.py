@@ -5,6 +5,8 @@ food.add("Kunafa")
 print(food)
 food.remove("chole bature")
 print(food)
+food.pop()
+
 # set do not entertain duplicacy
 
 #empty set

@@ -1,6 +1,6 @@
 # class creation
 class Vahicle:
-    # define class property
+    # attributes define the class property
     color = "black" #attribute - Whatever variable we create inside the class that is aclled attribute
     petrolOrDiesel = "petrol" #attribute
     mileage = "10" #attribute

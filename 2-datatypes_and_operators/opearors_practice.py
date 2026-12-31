@@ -2,8 +2,8 @@
 # Their sum, difference and product
 # Whether the first number is greater than the second
 
-num1 = 10
-num2 = 5
+num1 = int(input("Enter your first number: "))
+num2 = int(input("Enter your second number: "))
 sum = num1 + num2
 difference = num1 - num2
 product = num1 * num2 

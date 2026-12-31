@@ -11,9 +11,9 @@ print("Now we are out of the while loop")
 
 '''
 num=1 Suman Panda
-num=2 Suman Panda
-num=3 Suman Panda
-num=4 Suman Panda
-num=5 Suman Panda
+num=1+1=2 Suman Panda
+num=2+1=3 Suman Panda
+num=3+1=4 Suman Panda
+num=4+1=5 Suman Panda
 Now we are out of the while loop
 '''

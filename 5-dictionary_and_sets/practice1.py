@@ -2,6 +2,7 @@
 # Add the subjects one by one and print the final dictionary.
 
 marks = {}
+# print(type(marks))
 
 marks["Maths"] = 99
 marks["Chemistry"] = 99

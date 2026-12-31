@@ -4,7 +4,7 @@
 # file.close()
 
 # Important to close a file
-# not consume space in memory... any other person come do changes of you file  that is the quality of responsible programmer.
+# not consume space in memory... any other person come do not changes of your file  that is the quality of responsible programmer.
 
 
 # with keyword

@@ -15,7 +15,7 @@ welcome_message()    # function is being called
 
 # FUNCTION DEFINITION, we have only defined the function here 
 def inspire():
-    print("You are the master of your destiny: Suman")
+    print("You are the master of your destiny: Suman Panda")
 
 inspire()    
 
